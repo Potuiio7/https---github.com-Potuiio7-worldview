@@ -43,4 +43,22 @@ export const destinations: Destination[] = [
     description: 'Ivory-white marble mausoleum in Agra, India.',
     imageId: 'dest_taj_mahal',
   },
+  {
+    id: 'colosseum',
+    name: 'Colosseum',
+    description: 'An ancient amphitheater in the center of Rome, Italy.',
+    imageId: 'dest_colosseum',
+  },
+  {
+    id: 'petra',
+    name: 'Petra',
+    description: 'A historical and archaeological city in southern Jordan.',
+    imageId: 'dest_petra',
+  },
+  {
+    id: 'christ-the-redeemer',
+    name: 'Christ the Redeemer',
+    description: 'A famous statue of Jesus Christ in Rio de Janeiro, Brazil.',
+    imageId: 'dest_christ_redeemer',
+  },
 ];
