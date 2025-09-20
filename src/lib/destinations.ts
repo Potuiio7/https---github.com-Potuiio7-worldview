@@ -61,4 +61,22 @@ export const destinations: Destination[] = [
     description: 'A famous statue of Jesus Christ in Rio de Janeiro, Brazil.',
     imageId: 'dest_christ_redeemer',
   },
+  {
+    id: 'stonehenge',
+    name: 'Stonehenge',
+    description: 'A prehistoric monument in Wiltshire, England.',
+    imageId: 'dest_stonehenge',
+  },
+  {
+    id: 'angkor-wat',
+    name: 'Angkor Wat',
+    description: 'A temple complex in Cambodia.',
+    imageId: 'dest_angkor_wat',
+  },
+  {
+    id: 'santorini',
+    name: 'Santorini',
+    description: 'A stunning volcanic island in Greece.',
+    imageId: 'dest_santorini',
+  },
 ];
