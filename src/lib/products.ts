@@ -50,4 +50,25 @@ export const products: Product[] = [
     price: 35.0,
     imageId: 'prod_bangles',
   },
+  {
+    id: 'rome-sandals',
+    name: 'Roman Gladiator Sandals',
+    description: 'Leather sandals inspired by ancient Roman gladiators.',
+    price: 95.0,
+    imageId: 'prod_sandals',
+  },
+  {
+    id: 'greece-amulet',
+    name: 'Greek Evil Eye Amulet',
+    description: 'A traditional amulet to ward off evil.',
+    price: 20.0,
+    imageId: 'prod_amulet',
+  },
+  {
+    id: 'brazil-hammock',
+    name: 'Brazilian Hammock',
+    description: 'A comfortable and colorful hammock, perfect for relaxing.',
+    price: 85.0,
+    imageId: 'prod_hammock',
+  },
 ];

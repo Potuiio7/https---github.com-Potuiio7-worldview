@@ -18,6 +18,9 @@
     { "id": "prod_fan", "description": "Traditional Chinese Fan", "imageUrl": "https://picsum.photos/seed/fan/400/400", "imageHint": "chinese fan" },
     { "id": "prod_poncho", "description": "Alpaca Wool Poncho", "imageUrl": "https://picsum.photos/seed/poncho/400/400", "imageHint": "wool poncho" },
     { "id": "prod_necklace", "description": "Silver Cartouche Necklace", "imageUrl": "https://picsum.photos/seed/necklace/400/400", "imageHint": "silver necklace" },
-    { "id": "prod_bangles", "description": "Set of Lac Bangles", "imageUrl": "https://picsum.photos/seed/bangles/400/400", "imageHint": "colorful bangles" }
+    { "id": "prod_bangles", "description": "Set of Lac Bangles", "imageUrl": "https://picsum.photos/seed/bangles/400/400", "imageHint": "colorful bangles" },
+    { "id": "prod_sandals", "description": "Roman Gladiator Sandals", "imageUrl": "https://picsum.photos/seed/sandals/400/400", "imageHint": "gladiator sandals" },
+    { "id": "prod_amulet", "description": "Greek Evil Eye Amulet", "imageUrl": "https://picsum.photos/seed/amulet/400/400", "imageHint": "evil-eye amulet" },
+    { "id": "prod_hammock", "description": "Brazilian Hammock", "imageUrl": "https://picsum.photos/seed/hammock/400/400", "imageHint": "hammock" }
   ]
 }
