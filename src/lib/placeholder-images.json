@@ -1,3 +1,17 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    { "id": "dest_eiffel", "description": "Eiffel Tower", "imageUrl": "https://picsum.photos/seed/eiffel/600/400", "imageHint": "Eiffel Tower" },
+    { "id": "dest_ghana", "description": "Cape Coast Castle", "imageUrl": "https://picsum.photos/seed/ghana/600/400", "imageHint": "castle coast" },
+    { "id": "dest_great_wall", "description": "Great Wall of China", "imageUrl": "https://picsum.photos/seed/china-wall/600/400", "imageHint": "Great Wall" },
+    { "id": "dest_machu_picchu", "description": "Machu Picchu", "imageUrl": "https://picsum.photos/seed/peru/600/400", "imageHint": "Machu Picchu" },
+    { "id": "dest_giza", "description": "Pyramids of Giza", "imageUrl": "https://picsum.photos/seed/egypt/600/400", "imageHint": "pyramids giza" },
+    { "id": "dest_taj_mahal", "description": "Taj Mahal", "imageUrl": "https://picsum.photos/seed/india/600/400", "imageHint": "Taj Mahal" },
+    { "id": "prod_scarf", "description": "Chic Parisian Scarf", "imageUrl": "https://picsum.photos/seed/scarf/400/400", "imageHint": "silk scarf" },
+    { "id": "prod_beads", "description": "Handmade Kente Beads", "imageUrl": "https://picsum.photos/seed/beads/400/400", "imageHint": "colorful beads" },
+    { "id": "prod_fan", "description": "Traditional Chinese Fan", "imageUrl": "https://picsum.photos/seed/fan/400/400", "imageHint": "chinese fan" },
+    { "id": "prod_poncho", "description": "Alpaca Wool Poncho", "imageUrl": "https://picsum.photos/seed/poncho/400/400", "imageHint": "wool poncho" },
+    { "id": "prod_necklace", "description": "Silver Cartouche Necklace", "imageUrl": "https://picsum.photos/seed/necklace/400/400", "imageHint": "silver necklace" },
+    { "id": "prod_bangles", "description": "Set of Lac Bangles", "imageUrl": "https://picsum.photos/seed/bangles/400/400", "imageHint": "colorful bangles" }
+  ]
 }
